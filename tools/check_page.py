@@ -12,6 +12,7 @@ REQUIRED_LINKS = [
     "https://parramattaguide.substack.com/subscribe",
     "https://rydeguide.substack.com/subscribe",
     "https://baysidewatch.substack.com/subscribe",
+    "https://kuringgaicourier.substack.com/subscribe",
 ]
 # Second-language editions with a live Substack. Empty until one is created: the zh-Hans addresses
 # listed here before 8 Dec 2026 (parramattaguidezh, rydeguidezh, baysidewatchzh) were never set up and 404.
