@@ -13,7 +13,7 @@ REQUIRED_LINKS = [
     "https://rydeguide.substack.com/subscribe",
     "https://liverpoolcouncilnews.substack.com/subscribe",
     "https://baysidewatch.substack.com/subscribe",
-    "https://theconcordia.substack.com/subscribe",
+    "https://canadabaytoday.substack.com/subscribe",
     "https://kuringgaicourier.substack.com/subscribe",
 ]
 # Second-language editions with a live Substack. Empty until one is created: the zh-Hans addresses
