@@ -8,7 +8,7 @@ import sys
 from html.parser import HTMLParser
 
 REQUIRED_LINKS = [
-    "https://innerwestinsider.substack.com/subscribe",
+    "https://www.innerwestinsider.au/subscribe",
     "https://parramattaguide.substack.com/subscribe",
     "https://rydeguide.substack.com/subscribe",
     "https://liverpoolcouncilnews.substack.com/subscribe",
